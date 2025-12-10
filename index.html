@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Maycol Robin Quispe Calani - UPDS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💼</text></svg>">
+    
+    <!-- Script de inicialización temprana de tema -->
+    <script>
+        (function() {
+            const theme = localStorage.getItem('portfolio-theme') || 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+            document.body.setAttribute('data-theme', theme);
+            console.log('Tema temprano aplicado:', theme);
+        })();
+    </script>
+</head>
+<body>
+    <!-- Cursor Personalizado -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner">
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+            </div>
+            <h2 class="loading-text">Cargando Portafolio</h2>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header con Navegación -->
+    <header class="main-header" id="mainHeader">
+        <div class="container">
+            <nav class="main-nav">
+                <a href="#inicio" class="logo">
+                    <div class="logo-icon">MQ</div>
+                    <div class="logo-text">
+                        <span class="logo-name">Maycol Quispe</span>
+                        <span class="logo-title">Desarrollador Full Stack</span>
+                    </div>
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Menú de navegación">
+                    <span class="hamburger"></span>
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="#sobre-mi" class="nav-link"><i class="fas fa-user"></i> Sobre Mí</a></li>
+                    <li><a href="#proyectos" class="nav-link"><i class="fas fa-code"></i> Proyectos</a></li>
+                    <li><a href="#habilidades" class="nav-link"><i class="fas fa-star"></i> Habilidades</a></li>
+                    <li><a href="#experiencia" class="nav-link"><i class="fas fa-briefcase"></i> Experiencia</a></li>
+                    <li><a href="#contacto" class="nav-link btn-contact"><i class="fas fa-paper-plane"></i> Contacto</a></li>
+                </ul>
+
+                <div class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero / Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="particles-container" id="particles"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span><i class="fas fa-graduation-cap"></i> Estudiante UPDS</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="text-gradient">Maycol Robin</span>
+                        <span class="text-gradient">Quispe Calani</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Desarrollador <span class="typewriter" id="typewriter"></span>
+                    </p>
+                    <p class="hero-description">
+                        Creo experiencias digitales innovadoras con código limpio, diseño intuitivo 
+                        y tecnologías modernas. Especializado en desarrollo web full stack.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#proyectos" class="btn-primary">
+                            <span>Ver Proyectos</span>
+                            <i class="fas fa-arrow-down"></i>
+                        </a>
+                        <a href="#contacto" class="btn-secondary">
+                            <span>Contactar</span>
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number" data-count="25">0</div>
+                            <div class="stat-label">Proyectos</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="98">0</div>
+                            <div class="stat-label">Satisfacción</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="3">0</div>
+                            <div class="stat-label">Años Exp.</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="main-image">
+                            <img src="https://ui-avatars.com/api/?name=Maycol+Quispe&background=1a3a8f&color=fff&size=400&bold=true&font-size=0.5" 
+                                alt="Maycol Quispe" class="profile-img">
+                            <div class="image-decoration"></div>
+                            <div class="image-decoration2"></div>
+                        </div>
+                        
+                        <div class="floating-badges">
+                            <div class="badge html">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="badge css">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="badge js">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="badge react">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">01</span>
+                    Sobre <span class="text-gradient">Mí</span>
+                </h2>
+                <p class="section-subtitle">Conoce más sobre mi trayectoria y pasión por el desarrollo</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                            alt="Trabajando en proyecto" class="about-img">
+                        <div class="image-overlay"></div>
+                        <div class="experience-badge">
+                            <div class="exp-number">3+</div>
+                            <div class="exp-text">Años de<br>Experiencia</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-info">
+                    <div class="about-intro">
+                        <h3>¡Hola! Soy <span class="text-gradient">Maycol</span></h3>
+                        <p>
+                            Estudiante de la <strong>Universidad Privada Domingo Savio (UPDS)</strong> 
+                            apasionado por el desarrollo web y la creación de soluciones digitales innovadoras. 
+                            Me especializo en crear interfaces atractivas y funcionales que brindan 
+                            experiencias de usuario excepcionales.
+                        </p>
+                    </div>
+                    
+                    <div class="about-details">
+                        <div class="detail">
+                            <h4><i class="fas fa-graduation-cap"></i> Educación</h4>
+                            <p>UPDS - Ingeniería en Sistemas</p>
+                            <p class="detail-meta">2022 - Presente</p>
+                        </div>
+                        <div class="detail">
+                            <h4><i class="fas fa-map-marker-alt"></i> Ubicación</h4>
+                            <p>Cochabamba, Bolivia</p>
+                        </div>
+                        <div class="detail">
+                            <h4><i class="fas fa-language"></i> Idiomas</h4>
+                            <p>Español (Nativo), Inglés (Intermedio)</p>
+                        </div>
+                        <div class="detail">
+                            <h4><i class="fas fa-heart"></i> Intereses</h4>
+                            <p>UI/UX Design, IoT, Inteligencia Artificial</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-actions">
+                        <a href="#contacto" class="btn-primary">
+                            <i class="fas fa-download"></i> Descargar CV
+                        </a>
+                        <a href="#proyectos" class="btn-secondary">
+                            <i class="fas fa-eye"></i> Ver Trabajos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos (Tarjetas Interactivas) -->
+    <section id="proyectos" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    Proyectos <span class="text-gradient">Destacados</span>
+                </h2>
+                <p class="section-subtitle">Explora mis trabajos más recientes y significativos</p>
+            </div>
+            
+            <!-- NUEVO: SISTEMA DE FILTRO AVANZADO -->
+            <div class="advanced-filter-container">
+                <div class="filter-header">
+                    <h3><i class="fas fa-filter"></i> Buscar Proyectos por Categoría</h3>
+                    <p class="filter-description">
+                        Selecciona una categoría para filtrar proyectos específicos. 
+                        Puedes buscar por tecnología, tipo de proyecto o área de desarrollo.
+                    </p>
+                </div>
+                
+                <div class="filter-select-wrapper">
+                    <select id="advanced-project-filter" class="advanced-filter-select">
+                        <option value="all">🔍 Explorar todos los proyectos...</option>
+                        
+                        <!-- CATEGORÍAS PRINCIPALES -->
+                        <optgroup label="🎓 Área de Desarrollo">
+                            <option value="software-development">💻 Desarrollo de Software</option>
+                            <option value="web-development">🌐 Desarrollo Web</option>
+                            <option value="mobile-development">📱 Desarrollo Móvil</option>
+                            <option value="database-systems">🗄️ Bases de Datos</option>
+                            <option value="network-systems">🌐 Sistemas de Redes</option>
+                            <option value="security-systems">🔐 Seguridad Informática</option>
+                        </optgroup>
+                        
+                        <!-- TIPOS DE PROYECTOS -->
+                        <optgroup label="🌐 Tipos de Proyecto">
+                            <option value="corporate-site">🏢 Sitio Corporativo</option>
+                            <option value="ecommerce-site">🛒 Tienda en Línea</option>
+                            <option value="portfolio-site">🎨 Portafolio</option>
+                            <option value="blog-site">✍️ Blog Personal</option>
+                            <option value="landing-page">🚀 Landing Page</option>
+                            <option value="web-application">🔄 Aplicación Web</option>
+                        </optgroup>
+                        
+                        <!-- TECNOLOGÍAS -->
+                        <optgroup label="🔧 Stack Tecnológico">
+                            <option value="html-css-js">🔼 HTML/CSS/JavaScript (Frontend Básico)</option>
+                            <option value="javascript-projects">📜 JavaScript/TypeScript</option>
+                            <option value="react-projects">⚛️ React.js</option>
+                            <option value="vue-projects">🟢 Vue.js</option>
+                            <option value="node-projects">📦 Node.js</option>
+                            <option value="python-projects">🐍 Python</option>
+                            <option value="php-projects">🐘 PHP</option>
+                        </optgroup>
+                        
+                        
+                        <!-- FILTROS ESPECIALES -->
+                        <optgroup label="⭐ Destacados">
+                            <option value="featured-projects">🏆 Proyectos Destacados</option>
+                            <option value="recent-projects">🆕 Proyectos Recientes</option>
+                            <option value="upds-projects">🎓 Proyectos UPDS</option>
+                        </optgroup>
+                    </select>
+                    
+                    <div class="filter-indicator">
+                        <span class="active-filter" id="activeFilterText">Mostrando todos los proyectos</span>
+                        <button class="clear-filter-btn" id="clearFilterBtn">
+                            <i class="fas fa-times"></i> Limpiar filtro
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="filter-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <span id="projectCount">0</span> proyectos encontrados
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-filter"></i>
+                        <span id="filterStatus">Sin filtro activo</span>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN DEL NUEVO SISTEMA DE FILTRO -->
+            
+            <!-- Filtros de Categorías -->
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+            <!-- Filtros por Módulos (añadidos) -->
+            <div class="projects-filter modules-filter" aria-label="Filtros por módulos">
+                <span class="filter-label">Módulos:</span>
+                <button class="filter-btn module-btn" data-filter="modulo1">Módulo 1</button>
+                <button class="filter-btn module-btn" data-filter="modulo2">Módulo 2</button>
+                <button class="filter-btn module-btn" data-filter="modulo3">Módulo 3</button>
+                <button class="filter-btn module-btn" data-filter="modulo4">Módulo 4</button>
+                <button class="filter-btn module-btn" data-filter="modulo5">Módulo 5</button>
+            </div>
+            
+            <!-- Grid de Proyectos -->
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <div class="project-card" data-category="web fullstack" data-id="1">
+                    <div class="project-image">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <img src="https://i.postimg.cc/50JXj8cj/7b002575-8529-4fdf-9af3-1f7bccaf8cc3.jpg" 
+                            alt="E-commerce Platform">
+                        <div class="project-overlay">
+                            <button class="project-preview">
+                                <a href="https://github.com/robin-qc/Mod1Eje1-tarjeta-perfil/tree/robin-qc-tarjeta-perfil" class="project-preview" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">E-commerce Platform</h3>
+                            <div class="project-meta">
+                                <span class="meta-date"><i class="far fa-calendar"></i> 2024</span>
+                                <span class="meta-type">Full Stack</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-actions">
+                            <button class="action-btn view-details" data-project="1">
+                                <i class="fas fa-eye"></i> Ver Detalles
+                            </button>
+                            <a href="#" class="action-btn">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 2 -->
+                <div class="project-card" data-category="mobile uiux" data-id="2">
+                    <div class="project-image">
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Dart</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                            alt="Fitness App">
+                        <div class="project-overlay">
+                            <button class="project-preview">
+                                <a href="https://robin-qc.github.io/Mod1Eje1-tarjeta-perfil/#" class="project-preview" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Fitness Tracker App</h3>
+                            <div class="project-meta">
+                                <span class="meta-date"><i class="far fa-calendar"></i> 2024</span>
+                                <span class="meta-type">Mobile</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Aplicación móvil para seguimiento de ejercicios, nutrición y progreso 
+                            personal con análisis de datos en tiempo real.
+                        </p>
+                        <div class="project-actions">
+                            <button class="action-btn view-details" data-project="2">
+                                <i class="fas fa-eye"></i> Ver Detalles
+                            </button>
+                            <a href="#" class="action-btn">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto 3 -->
+                <div class="project-card" data-category="web uiux" data-id="3">
+                    <div class="project-image">
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Sass</span>
+                            <span class="tag">REST API</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                            alt="Analytics Dashboard">
+                        <div class="project-overlay">
+                            <button class="project-preview">
+                                <a href="https://robin-qc.github.io/Mod1Eje1-tarjeta-perfil/#" class="project-preview" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Analytics Dashboard</h3>
+                            <div class="project-meta">
+                                <span class="meta-date"><i class="far fa-calendar"></i> 2023</span>
+                                <span class="meta-type">Web App</span>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Panel de control interactivo para visualización y análisis de datos 
+                            con gráficos dinámicos y reportes personalizables.
+                        </p>
+                        <div class="project-actions">
+                            <button class="action-btn view-details" data-project="3">
+                                <i class="fas fa-eye"></i> Ver Detalles
+                            </button>
+                            <a href="#" class="action-btn">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Más proyectos se añadirán dinámicamente -->
+            </div>
+            
+            <!-- Botón para añadir nuevo proyecto -->
+            <div class="add-project-container">
+                <button class="add-project-btn" id="addProjectBtn">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Añadir Nuevo Proyecto</span>
+                </button>
+            </div>
+            <!-- CONTENEDOR PARA BOTONES DE EDITAR Y ELIMINAR (NUEVO) -->
+            <div class="project-management-container" id="projectManagementContainer">
+                <div class="project-management-buttons">
+                    <button class="management-btn edit-btn" id="editProjectBtn">
+                        <i class="fas fa-edit"></i>
+                        <span>Editar Proyecto</span>
+                    </button>
+                    <button class="management-btn delete-btn" id="deleteProjectBtn">
+                        <i class="fas fa-trash-alt"></i>
+                        <span>Eliminar Proyecto</span>
+                    </button>
+                </div>
+                <p class="management-hint">Selecciona un proyecto primero para habilitar estas opciones</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Modal de Detalles de Proyecto -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Contenido cargado dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Formulario para Añadir Proyecto -->
+    <div class="add-project-modal" id="addProjectModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="addModalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <h3><i class="fas fa-plus-circle"></i> Añadir Nuevo Proyecto</h3>
+                <p>Comparte tu trabajo con el mundo</p>
+            </div>
+            <form class="project-form" id="projectForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="projectTitle"><i class="fas fa-heading"></i> Título del Proyecto</label>
+                        <input type="text" id="projectTitle" required placeholder="Ej: E-commerce Platform">
+                    </div>
+                    <div class="form-group">
+                        <label for="projectCategory"><i class="fas fa-tags"></i> Categoría</label>
+                        <select id="projectCategory" required>
+                            <option value="">Seleccionar categoría</option>
+                            <option value="web">Desarrollo Web</option>
+                            <option value="mobile">Desarrollo Mobile</option>
+                            <option value="uiux">Diseño UI/UX</option>
+                            <option value="fullstack">Full Stack</option>
+                            <option value="backend">Backend</option>
+                            <option value="devops">DevOps</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <!-- Selector de Módulo -->
+                <div class="form-group">
+                    <label for="projectModule"><i class="fas fa-layer-group"></i> Módulo</label>
+                    <select id="projectModule">
+                        <option value="">Sin asignar</option>
+                        <option value="modulo1">Módulo 1</option>
+                        <option value="modulo2">Módulo 2</option>
+                        <option value="modulo3">Módulo 3</option>
+                        <option value="modulo4">Módulo 4</option>
+                        <option value="modulo5">Módulo 5</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="projectDescription"><i class="fas fa-align-left"></i> Descripción</label>
+                    <textarea id="projectDescription" required 
+                        placeholder="Describe tu proyecto, tecnologías utilizadas y objetivos alcanzados..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="projectTechnologies"><i class="fas fa-code"></i> Tecnologías (separadas por comas)</label>
+                    <input type="text" id="projectTechnologies" required 
+                        placeholder="Ej: React, Node.js, MongoDB, Express">
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="projectYear"><i class="far fa-calendar"></i> Año</label>
+                        <input type="number" id="projectYear" required min="2000" max="2030" value="2024">
+                    </div>
+                    <div class="form-group">
+                        <label for="projectImage"><i class="fas fa-image"></i> URL de la Imagen</label>
+                        <input type="url" id="projectImage" 
+                            placeholder="https://ejemplo.com/imagen.jpg">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="projectGithub"><i class="fab fa-github"></i> Enlace a GitHub</label>
+                        <input type="url" id="projectGithub" placeholder="https://github.com/usuario/proyecto">
+                    </div>
+                    <div class="form-group">
+                        <label for="projectDemo"><i class="fas fa-external-link-alt"></i> Enlace a Demo</label>
+                        <input type="url" id="projectDemo" placeholder="https://demo.ejemplo.com">
+                    </div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-save"></i> Guardar Proyecto
+                    </button>
+                    <button type="button" class="btn-secondary" id="cancelAddProject">
+                        Cancelar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sección Habilidades -->
+    <section id="habilidades" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">03</span>
+                    Mis <span class="text-gradient">Habilidades</span>
+                </h2>
+                <p class="section-subtitle">Tecnologías y herramientas que domino</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i> Frontend
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-level="95">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>HTML5</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="92">
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>CSS3</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="88">
+                            <div class="skill-icon">
+                                <i class="fab fa-js"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>JavaScript</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>React</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-server"></i> Backend
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-level="82">
+                            <div class="skill-icon">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Node.js</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 82%"></div>
+                                </div>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="78">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>MongoDB</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 78%"></div>
+                                </div>
+                                <span class="skill-percent">78%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Firebase</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-icon">
+                                <i class="fas fa-code-branch"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Express</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i> Herramientas
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item" data-level="90">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Git</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-icon">
+                                <i class="fab fa-figma"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Figma</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="88">
+                            <div class="skill-icon">
+                                <i class="fas fa-terminal"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Terminal</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item" data-level="83">
+                            <div class="skill-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h4>Cloud</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 83%"></div>
+                                </div>
+                                <span class="skill-percent">83%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Experiencia -->
+    <section id="experiencia" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">04</span>
+                    Experiencia <span class="text-gradient">Profesional</span>
+                </h2>
+                <p class="section-subtitle">Mi trayectoria y logros profesionales</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 - Presente</div>
+                        <h3 class="timeline-title">Desarrollador Full Stack</h3>
+                        <p class="timeline-company">Tech Solutions Bolivia</p>
+                        <p class="timeline-description">
+                            Desarrollo de aplicaciones web completas utilizando React y Node.js. 
+                            Implementación de APIs RESTful y optimización de rendimiento.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3 class="timeline-title">Desarrollador Frontend</h3>
+                        <p class="timeline-company">Digital Agency Co.</p>
+                        <p class="timeline-description">
+                            Creación de interfaces de usuario responsivas y accesibles. 
+                            Colaboración en proyectos para clientes internacionales.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Vue.js</span>
+                            <span>Sass</span>
+                            <span>Webpack</span>
+                            <span>Jest</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - 2023</div>
+                        <h3 class="timeline-title">Desarrollador Web Junior</h3>
+                        <p class="timeline-company">Startup Innovadora</p>
+                        <p class="timeline-description">
+                            Desarrollo de landing pages y aplicaciones web básicas. 
+                            Aprendizaje de buenas prácticas y metodologías ágiles.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">05</span>
+                    Contacta<span class="text-gradient">me</span>
+                </h2>
+                <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>maycol.quispe@upds.edu.bo</p>
+                            <a href="mailto:maycol.quispe@upds.edu.bo" class="contact-link">
+                                Enviar mensaje <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <p>+591 123 456 789</p>
+                            <a href="tel:+591123456789" class="contact-link">
+                                Llamar ahora <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <p>Cochabamba, Bolivia</p>
+                            <a href="#" class="contact-link">
+                                Ver en mapa <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre completo *</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto *</label>
+                            <input type="text" id="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo">MQ</div>
+                    <div class="footer-info">
+                        <h3>Maycol Quispe</h3>
+                        <p>Desarrollador Full Stack & UI/UX Designer</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#proyectos">Proyectos</a>
+                    <a href="#habilidades">Habilidades</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Mantente Actualizado</h4>
+                    <p>Suscríbete para recibir novedades sobre mis proyectos.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Maycol Robin Quispe Calani. Todos los derechos reservados.</p>
+                <p class="footer-upds">
+                    <i class="fas fa-graduation-cap"></i> Estudiante de la Universidad Privada Domingo Savio (UPDS)
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón de Volver Arriba -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
